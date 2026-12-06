@@ -4,3 +4,5 @@ auth/
 .idea/
 .env
 logs/
+package-lock.json
+yarn.lock
